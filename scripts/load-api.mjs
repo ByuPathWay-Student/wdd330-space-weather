@@ -85,22 +85,24 @@ function displayMoon(data) {
     mcard.innerHTML = `<h2>Tonight's Moon Phase</h2>
     <p class="moonImg">${mimg}</p>
     <h3>${mphase}</h3>
-    <p>Day of cycle: ${dayofCycle}</p>
-    <p>Illumination Percent: ${illumPerc}</p>
-    <p>Next Moon Phase: ${nextPhase}</p>
-    <p>Day(s) until next phase: ${daysuntil}</p>`;
+    <p><strong>Day of cycle:</strong> ${dayofCycle}</p>
+    <p><strong>Illumination Percent:</strong> ${illumPerc}</p>
+    <p><strong>Next Moon Phase:</strong> ${nextPhase}</p>
+    <p><strong>Day(s) until next phase:</strong> ${daysuntil}</p>`;
 
     wDisplay.appendChild(mcard);
 }
 
 function displaySpaceW(data) {
     const kpCard = document.createElement('div');
+    kpCard.classList.add("kpindexCard");
+    
     const kp = data['0'].kp_index;
     const estimate = data['0'].estimated_kp;
 
     kpCard.innerHTML = `<h2>Today's kp-index</h2>
-    <p>kp-index: ${kp}</p>
-    <p>kp-index Estimate: ${estimate}</p>`;
+    <p><strong>kp-index:</strong> ${kp}</p>
+    <p><strong>kp-index Estimate:</strong> ${estimate}</p>`;
     
     wDisplay.appendChild(kpCard);
 }
