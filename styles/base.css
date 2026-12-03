@@ -71,7 +71,7 @@ main {
  & .weatherDisplay div {
     background-color: var(--accent-color-two);
     color: var(--primary-color);
-    box-shadow: 0px 0px 20px #c7ccd0;
+    box-shadow: 0px 0px 20px #2727275e;
     border-radius: 10px;
     padding: 20px;
     animation: floatIn 0.5s ease-out forwards;
