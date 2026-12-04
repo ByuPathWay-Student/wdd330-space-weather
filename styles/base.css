@@ -88,7 +88,7 @@ footer {
 .weatherDisplay {
     text-align: center;
     padding: 1rem;
-    
+
 }
 
 & .weatherDisplay div {
@@ -135,6 +135,31 @@ footer {
 
 .moonImg {
     font-size: 60px;
+}
+
+.lquestion {
+    text-align: center;
+    font-size: 25px;
+    padding: 1rem;
+    margin: 2rem;
+    border-bottom: 1px solid var(--primary-color);
+}
+
+.learnSection img {
+    height: 300px;
+    width: auto;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid var(--primary-color);
+}
+
+#learnCard {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid var(--primary-color);
+    margin: 2rem;
+    background-color: var(--accent-color-two);
+    border-radius: 7px;
 }
 
 @keyframes floatIn {
@@ -251,6 +276,17 @@ footer {
     #jcard {
         grid-row: 3;
     }
+
+    .learnSection {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-top: 1rem;
+    }
+
+    .learnSection img {
+        height: 500px;
+    }
+
 }
 
 /* medium */
