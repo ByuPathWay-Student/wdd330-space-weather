@@ -8,93 +8,97 @@
 * {
     font-family: "Roboto", sans-serif;
     margin: 0;
+    padding: 0;
 }
 
-h1 {
+h1,
+h2,
+h3 {
     font-family: "Space Grotesk", sans-serif;
     color: var(--primary-color);
 }
 
-header {
+.head-itms {
     display: flex;
     align-items: center;
-    display: grid;
-    grid-template-columns: 1fr 500px 1fr;
-    padding: 2rem;
+    justify-content: space-between;
+    padding: 1rem;
+    font-size: 15px;
 }
 
-header, footer {
+.head-itms,
+footer {
+    color: var(--accent-color-one);
+    background-color: var(--primary-color);
+}
+
+.head-itms h1 {
+    color: var(--accent-color-one);
+}
+
+#ham-bttn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+& #ham-bttn::after {
+    content: "\2630";
+    font-size: 3rem;
+    color: var(--accent-color-one);
+}
+
+& #ham-bttn.show::after {
+    content: "\00D7";
+    font-size: 3.5rem;
+}
+
+#nav-itms {
+    display: none;
+}
+
+& #nav-itms.show {
+    display: block;
+}
+
+& #nav-itms ul {
+    background-color: var(--accent-color-one);
+    position: relative;
+}
+
+& #nav-itms li {
+    list-style: none;
+}
+
+& #nav-itms a {
+    display: block;
+    text-decoration: none;
+    padding: 1rem;
+    color: var(--primary-color);
+    font-weight: bolder;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+& #nav-itms a:hover {
     background-color: var(--primary-color);
     color: var(--accent-color-one);
 }
 
-header h1 {
-    text-align: center;
-    color: var(--accent-color-one);
-}
-
-header a {
-    text-decoration: none;
-    padding: 1rem;
-    color: var(--accent-color-one);
-    font-weight: bolder;
-    font-size: 20px;
-}
-header a:hover {
-    background-color: var(--accent-color-one);
-    color: var(--primary-color);
-}
-
-body {
-    background: linear-gradient(0deg, var(--accent-color-one), var(--accent-color-two));
-}
-
-/* possibly remove main styling when doing the rest of the css */
-main {
-    padding: 5rem;
-    width: 890px;
-    margin: 0 auto;
-    background-color: #FFFF;
-    box-shadow: 0px 0px 20px #2727275e;
-}
-
 .weatherDisplay {
-    
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10rem;
-    justify-content: space-around;
     text-align: center;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--primary-color);
-}
- & .weatherDisplay div {
-    background-color: var(--accent-color-two);
-    color: var(--primary-color);
-    box-shadow: 0px 0px 20px #2727275e;
-    border-radius: 10px;
-    padding: 20px;
-    animation: floatIn 0.5s ease-out forwards;
-} & .weatherDisplay div p {
-    padding: 5px;
-    margin-top: 10px;
-}
-
-.cards {
-    display: grid;
-    grid-template-rows: 1fr 1fr 1fr;
-    grid-template-columns: 1fr 1fr;
-    margin-top: 3rem;
     padding: 1rem;
+    
 }
 
-#lcard {
-    grid-column: -2;
-    grid-row: 2;
+& .weatherDisplay div {
+    padding: 2rem;
+    border-bottom: 1px solid var(--primary-color);
+
 }
 
-#jcard {
-    grid-row: 3;
+.kpindexCard h2 {
+    margin-bottom: 1rem;
 }
 
 .card {
@@ -138,8 +142,162 @@ footer {
         opacity: 0;
         transform: translateY(15px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0)
+    }
+}
+
+/* large */
+@media only screen and (min-width: 64rem) {
+    header {
+        display: grid;
+        grid-template-columns: 1fr 450px;
+        align-items: center;
+        background-color: var(--primary-color);
+    }
+
+    .head-itms {
+        display: grid;
+        grid-template-columns: 10rem 1fr;
+        text-align: left;
+        padding-left: 5rem;
+    }
+
+    .head-itms img {
+        width: 10rem;
+        height: auto;
+    }
+
+    #ham-bttn {
+        display: none;
+    }
+
+    #nav-itms {
+        justify-content: center;
+    }
+
+    #nav-itms ul,
+    #nav-itms,
+    #nav-itms a {
+        display: flex;
+        background-color: transparent;
+    }
+
+    #nav-itms a {
+        padding: 1rem;
+        color: var(--accent-color-one);
+        font-weight: bolder;
+        font-size: 20px;
+    }
+
+    #nav-itms a:hover {
+        background-color: var(--accent-color-one);
+        color: var(--primary-color);
+    }
+
+    body {
+        background: linear-gradient(0deg, var(--accent-color-one), var(--accent-color-two));
+    }
+
+    main {
+        padding: 5rem;
+        width: 890px;
+        margin: 0 auto;
+        background-color: #FFFF;
+        box-shadow: 0px 0px 20px #2727275e;
+    }
+
+    .weatherDisplay {
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10rem;
+        justify-content: space-around;
+        text-align: center;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid var(--primary-color);
+    }
+
+    & .weatherDisplay div {
+        background-color: var(--accent-color-two);
+        color: var(--primary-color);
+        box-shadow: 0px 0px 20px #2727275e;
+        border-radius: 10px;
+        padding: 20px;
+        animation: floatIn 0.5s ease-out forwards;
+        border: none;
+    }
+
+    & .weatherDisplay div p {
+        padding: 5px;
+        margin-top: 10px;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-columns: 1fr 1fr;
+        margin-top: 3rem;
+        padding: 1rem;
+    }
+
+    #lcard {
+        grid-column: -2;
+        grid-row: 2;
+    }
+
+    #jcard {
+        grid-row: 3;
+    }
+}
+
+/* medium */
+@media only screen and (min-width: 32rem) {
+    .head-itms {
+        padding: 2rem;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-columns: 1fr 1fr;
+        margin-top: 3rem;
+        padding: 1rem;
+    }
+
+    #lcard {
+        grid-column: -2;
+        grid-row: 2;
+    }
+
+    #jcard {
+        grid-row: 3;
+    }
+
+    .weatherDisplay {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        justify-content: space-around;
+        text-align: center;
+        padding: 2rem;
+        border-bottom: 1px solid var(--primary-color);
+    }
+
+    & .weatherDisplay div {
+        background-color: var(--accent-color-two);
+        color: var(--primary-color);
+        box-shadow: 0px 0px 20px #2727275e;
+        border-radius: 10px;
+        padding: 20px;
+        animation: floatIn 0.5s ease-out forwards;
+        border: none;
+    }
+
+    & .weatherDisplay div p {
+        padding: 5px;
+        margin-top: 10px;
     }
 }

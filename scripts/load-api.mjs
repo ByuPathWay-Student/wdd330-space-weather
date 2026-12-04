@@ -45,10 +45,6 @@ export function loadMoonApi() {
 
     function usingLocation(lat, lon) {
 
-        console.log(lat, lon);
-
-    
-    
         const mURL = `https://www.cyclecalcs.com/v2/moon?lat=${lat}&lon=${lon}`;
 
         async function moonFetch() {
