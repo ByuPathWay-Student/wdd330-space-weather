@@ -1,0 +1,42 @@
+[
+    {
+        "question": "What does kp-index stand for?",
+        "answer": "Answer"
+    },
+    {
+        "question": "What is the auroraborealis or northern lights?",
+        "answer": "answer2"
+    },
+    {
+        "question": "What is a solar flare?",
+        "answer": "sun answer"
+    },
+    {
+        "question": "What are the moon phases?",
+        "answer": "moon answer"
+    },
+    {
+        "question": "What is the difference between an asteroid and a meteor?",
+        "answer": "difference"
+    },
+    {
+        "question": "What is a sun spot?",
+        "answer": "sun spot answer"
+    },
+    {
+        "question": "The darker it is the more stars you'll see. (True or false.)",
+        "answer": "True"
+    },
+    {
+        "question": "What is a comet?",
+        "answer": "comet is..."
+    },
+    {
+        "question": "What colors can the aurora be?",
+        "answer": "colors"
+    },
+    {
+        "question": "What is the difference between a lunar eclipse and a solar eclipse?",
+        "answer": "the difference eclipse..."
+    }
+]

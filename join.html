@@ -8,7 +8,7 @@
     <meta name="author" content="Adeline Scott">
     <meta name="description" content="WDD330 Final Project | Space Weather">
     <link rel="stylesheet" href="styles/base.css">
-    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/join.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
@@ -21,25 +21,37 @@
 <body>
     <header id="hPlace"></header>
     <main>
-        <h2>Join</h2>
-        <p class="reqInfo">* Indicates Required</p>
+        <h2 class="joinHead">Join</h2>
+        <p>Already have an account?<a class="accntPgTxt" href="account.html">Click Here!</a></p>
+        <div class="joinMain">
+            <p class="reqInfo">* Indicates Required</p>
 
-        <form action="account.html">
-            <label for="userName"> Enter a username<span class="req">*</span>
-                <input type="text" id="userName" name="username" required>
-            </label>
+            <form action="account.html">
+                <label for="userName"> Enter a username<span class="req">*</span>
+                    <input type="text" id="userName" name="username" required>
+                </label>
 
-            <label for="email"> Enter your email<span class="req">*</span>
-                <input type="email" id="email" name="uEmail" required>
-            </label>
+                <label for="email"> Enter your email<span class="req">*</span>
+                    <input type="email" id="email" name="uEmail" required>
+                </label>
 
-            <label for="phoneNum">Enter your phone number<span class="optionalTxt">(Optional)</span>
-                <input type="tel" id="phoneNum" name="phone-number">
-            </label>
+                <label for="phoneNum">Enter your phone number<span class="optionalTxt">(Optional)</span>
+                    <input type="tel" id="phoneNum" name="phone-number">
+                </label>
 
-            <button type="submit">Create Account</button>
+                <label for="fName">Enter your first name<span class="optionalTxt">(Optional)</span>
+                    <input type="text" id="fName" name="first-name">
+                </label>
 
-        </form>
+                <label for="lName">Enter your last name<span class="optionalTxt">(Optional)</span>
+                    <input type="text" id="lName" name="last-name">
+                </label>
+
+                <button type="submit">Create Account</button>
+
+            </form>
+
+        </div>
     </main>
     <footer id="fPlace"></footer>
 </body>
