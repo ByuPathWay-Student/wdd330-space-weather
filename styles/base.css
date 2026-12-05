@@ -34,6 +34,12 @@ footer {
 
 .head-itms h1 {
     color: var(--accent-color-one);
+    padding-left: 2rem;
+}
+
+.head-itms img {
+    width: 5rem;
+    height: auto;
 }
 
 #ham-bttn {
@@ -139,9 +145,13 @@ footer {
 
 .sources ul {
     list-style: none;
-} & .sources li {
+}
+
+& .sources li {
     padding: 5px;
-} & .sources a {
+}
+
+& .sources a {
     color: var(--accent-color-one);
 }
 
@@ -285,8 +295,7 @@ footer {
     }
 
     .head-itms img {
-        width: 10rem;
-        height: auto;
+        width: 8rem;
     }
 
     #ham-bttn {
@@ -394,6 +403,14 @@ footer {
 @media only screen and (min-width: 32rem) {
     .head-itms {
         padding: 2rem;
+    }
+
+    .head-itms h1 {
+        margin-right: 25rem;
+    }
+
+    .head-itms img {
+        width: 8rem;
     }
 
     .cards {

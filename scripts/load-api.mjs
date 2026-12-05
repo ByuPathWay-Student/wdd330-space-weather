@@ -6,7 +6,6 @@ export function loadSpaceWeatherAPI() {
             const response = await fetch(sURL);
             if (response.ok) {
                 const data = await response.json();
-                console.log(data);
                 displaySpaceW(data);
             } else {
                 throw Error(await response.text());
@@ -52,7 +51,6 @@ export function loadMoonApi() {
                 const response = await fetch(mURL);
                 if (response.ok) {
                     const data = await response.json();
-                    console.log(data);
                     displayMoon(data);
                 } else {
                     throw Error(await response.text());
@@ -95,10 +93,14 @@ function displaySpaceW(data) {
     
     const kp = data['0'].kp_index;
     const estimate = data['0'].estimated_kp;
+    const timestmp = data['0'].time_tag;
+    const kpType = data['0'].kp;
 
     kpCard.innerHTML = `<h2>Today's kp-index</h2>
     <p><strong>kp-index:</strong> ${kp}</p>
-    <p><strong>kp-index Estimate:</strong> ${estimate}</p>`;
+    <p><strong>kp-index Estimate:</strong> ${estimate}</p>
+    <p><strong>Time stamp:</strong> ${timestmp}</p>
+    <p><strong>Kp type:</strong> ${kpType}</p>`;
     
     wDisplay.appendChild(kpCard);
 }

@@ -6,7 +6,7 @@ export function createHeaderFooter() {
     const currYear = currDate.getFullYear();
 
     //Add logo
-    h.innerHTML = `<div class="head-itms"><img src="" alt="logo"> 
+    h.innerHTML = `<div class="head-itms"><img src="./images/sw-logo.webp" alt="logo"> 
     <h1>Space Weather</h1>
     <button id="ham-bttn" aria-label="Menu"></button>
     </div>
