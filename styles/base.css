@@ -266,6 +266,95 @@ footer {
     text-align: center;
 }
 
+.joinHead {
+    text-align: center;
+    padding: 1rem;
+}
+
+.joinMain {
+    padding-left: 2rem;
+}
+
+.accntpgPrompt {
+    padding: 1rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--primary-color);
+    margin: 1rem;
+}
+
+.accntPgTxt {
+    margin-top: 10px;
+    background-color: var(--secondary-color);
+    padding: .5rem;
+    display: inline-block;
+    white-space: nowrap;
+    border-radius: 5px;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 12px;
+}
+
+& .accntPgTxt:active {
+    background-color: #bda43c;
+}
+
+.reqInfo {
+    color: #6e0202;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.req {
+    color: #6e0202;
+}
+
+.optionalTxt {
+    color: #555555;
+    font-style: italic;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+label {
+    display: block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+.subBttn {
+    padding: 15px;
+    display: block;
+    margin-top: .5rem;
+    border-radius: 5px;
+}
+
+.subBttn {
+    width: 90%;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    background-color: var(--secondary-color);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+& .subBttn:hover {
+    cursor: pointer;
+}
+
+& .subBttn:active {
+    background-color: #bda43c;
+}
+
+/* maybe add a celebration animation when a user makes
+an account for the first time */
+
 @keyframes floatIn {
     from {
         opacity: 0;

@@ -22,11 +22,11 @@
     <header id="hPlace"></header>
     <main>
         <h2 class="joinHead">Join</h2>
-        <p>Already have an account?<a class="accntPgTxt" href="account.html">Click Here!</a></p>
+        <p class="accntpgPrompt">Already have an account?<a class="accntPgTxt" href="account.html">Click Here!</a></p>
         <div class="joinMain">
             <p class="reqInfo">* Indicates Required</p>
 
-            <form action="account.html">
+            <form action="account.html" method="GET">
                 <label for="userName"> Enter a username<span class="req">*</span>
                     <input type="text" id="userName" name="username" required>
                 </label>
@@ -35,19 +35,19 @@
                     <input type="email" id="email" name="uEmail" required>
                 </label>
 
-                <label for="phoneNum">Enter your phone number<span class="optionalTxt">(Optional)</span>
+                <label for="phoneNum">Enter your phone number <span class="optionalTxt">(Optional)</span>
                     <input type="tel" id="phoneNum" name="phone-number">
                 </label>
 
-                <label for="fName">Enter your first name<span class="optionalTxt">(Optional)</span>
+                <label for="fName">Enter your first name <span class="optionalTxt">(Optional)</span>
                     <input type="text" id="fName" name="first-name">
                 </label>
 
-                <label for="lName">Enter your last name<span class="optionalTxt">(Optional)</span>
+                <label for="lName">Enter your last name <span class="optionalTxt">(Optional)</span>
                     <input type="text" id="lName" name="last-name">
                 </label>
 
-                <button type="submit">Create Account</button>
+                <button type="submit" class="subBttn">Create Account</button>
 
             </form>
 
