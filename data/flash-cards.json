@@ -1,42 +1,42 @@
 [
     {
-        "question": "What does kp-index stand for?",
-        "answer": "Answer"
+        "question": "What does the letters k and p stand for in the kp-index?",
+        "answer": "Kp-index stands for the planetary k-index. The k is a German word, kennziffer. Kennziffer means characteristic digit."
     },
     {
-        "question": "What is the auroraborealis or northern lights?",
-        "answer": "answer2"
+        "question": "What is the aurora borealis or northern lights?",
+        "answer": "A bunch of light created when the Sun's particles react with the Earth's atmosphere."
     },
     {
         "question": "What is a solar flare?",
-        "answer": "sun answer"
+        "answer": "A solar flare is when the sun sends out massive amounts of energy."
     },
     {
-        "question": "What are the moon phases?",
-        "answer": "moon answer"
+        "question": "What are the Moon phases?",
+        "answer": "The different ways the Sun's light gets cast onto the Moon throughout it's cycle. Which changes the way it looks from Earth."
     },
     {
         "question": "What is the difference between an asteroid and a meteor?",
-        "answer": "difference"
+        "answer": "An asteroid orbits the sun, it becomes a meteor when it makes it into the atmosphere, if it doesn't burn up and touch the ground it becomes a meteorite."
     },
     {
-        "question": "What is a sun spot?",
-        "answer": "sun spot answer"
+        "question": "What is a Sun spot?",
+        "answer": "Sun spots are spots on the Sun that are cooler."
     },
     {
-        "question": "The darker it is the more stars you'll see. (True or false.)",
-        "answer": "True"
+        "question": "What is the difference between a meteor and a meteorite?",
+        "answer": "Meteors burn up in the Earth's atmosphere, and meteorites make it to the ground."
     },
     {
         "question": "What is a comet?",
-        "answer": "comet is..."
+        "answer": "A comet is a bunch of ice and dust that form an object that orbits the Sun."
     },
     {
         "question": "What colors can the aurora be?",
-        "answer": "colors"
+        "answer": "The aurora can be loads of different colors, some of the colors it can be are green, blue, red, purple, pink, and white."
     },
     {
         "question": "What is the difference between a lunar eclipse and a solar eclipse?",
-        "answer": "the difference eclipse..."
+        "answer": "A lunar eclipse is when the Earth goes between the Moon and the Sun, casting a shadow onto the Moon. A solar eclipse is when the Moon goes between the Sun and the Earth, and casts a shadow onto the Earth."
     }
 ]

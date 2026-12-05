@@ -24,7 +24,15 @@ export function createHeaderFooter() {
     </ul>
     </nav>`;
 
-    f.innerHTML = `<p>© ${currYear} | Adeline Scott | Space Weather</p>`;
+    f.innerHTML = `<p>© ${currYear} | Adeline Scott | Space Weather</p>
+    <div class="sources">Sources:
+    <ul>
+        <li><a href="https://www.spaceweather.gov/products/planetary-k-index">NOAA Space Weather Prediction Center</a></li>
+        <li><a href="https://svs.gsfc.nasa.gov/vis/a000000/a004900/a004934/Different_Colors_of_Auroras.pdf">NASA Different Colors of Auroras PDF</a></li>
+        <li><a href="https://spaceplace.nasa.gov/">NASA Space Place</a></li>
+        <li><a href="https://www.nasa.gov/">NASA</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/K-index">Wikipedia - K-index<a></a></a></li>
+    </ul></div>`;
 
     const hamButton = h.querySelector('#ham-bttn');
     const navItems = h.querySelector('#nav-itms');

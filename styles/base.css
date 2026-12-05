@@ -133,6 +133,18 @@ footer {
     text-align: center;
 }
 
+.sources {
+    padding: 1rem;
+}
+
+.sources ul {
+    list-style: none;
+} & .sources li {
+    padding: 5px;
+} & .sources a {
+    color: var(--accent-color-one);
+}
+
 .moonImg {
     font-size: 60px;
 }
@@ -143,6 +155,10 @@ footer {
     padding: 1rem;
     margin: 2rem;
     border-bottom: 1px solid var(--primary-color);
+}
+
+.learnSection {
+    margin-bottom: 5rem;
 }
 
 .learnSection img {
@@ -160,6 +176,84 @@ footer {
     margin: 2rem;
     background-color: var(--accent-color-two);
     border-radius: 7px;
+}
+
+#shuffleCrds {
+    text-align: center;
+    display: block;
+    margin: auto;
+    padding: 1rem;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    font-size: 17px;
+    margin-bottom: 2rem;
+}
+
+& #shuffleCrds:hover {
+    cursor: pointer;
+}
+
+& #shuffleCrds:active {
+    background-color: #bda43c;
+}
+
+.fCardContainer {
+    border-top: 1px solid var(--primary-color);
+    padding: 1rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.flipCard {
+    margin: 0 auto;
+    width: 150px;
+    min-height: 200px;
+    perspective: 1000px;
+    cursor: pointer;
+    padding: 12px;
+    margin-top: 2rem;
+
+}
+
+.fCardInside {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    background-color: var(--accent-color-one);
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px #2727275e;
+}
+
+.fCardInside.flipped {
+    transform: rotateY(180deg);
+    background-color: var(--accent-color-two);
+}
+
+.cardFront,
+.cardBack {
+    grid-area: 1 / 1;
+    width: 100%;
+    min-height: 200px;
+    padding: 20px;
+    box-sizing: border-box;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.cardBack {
+    transform: rotateY(180deg);
+}
+
+.instructions {
+    padding: 1rem;
+    font-style: italic;
+    color: var(--primary-color);
+    text-align: center;
 }
 
 @keyframes floatIn {
@@ -284,39 +378,16 @@ footer {
     }
 
     .learnSection img {
-        height: 500px;
+        height: 600px;
+        width: auto;
+        margin-top: 2rem;
     }
 
-}
+    .fCardContainer {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
 
-.flipCard {
-    width: 150px;
-    height: 200px;
-    perspective: 1000px;
-    cursor: pointer;
-}
-
-.fCardInside {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    transition: transform 0.6s;
-    transform-style: preserve-3d;
-}
-
-.fCardInside.flipped {
-    transform: rotateY(180deg);
-}
-
-.cardFront, .cardBack {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    backface-visibility: hidden;
-}
-
-.cardBack {
-    transform: rotateY(180deg);
 }
 
 /* medium */
@@ -365,5 +436,10 @@ footer {
     & .weatherDisplay div p {
         padding: 5px;
         margin-top: 10px;
+    }
+
+    .fCardContainer {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
     }
 }
