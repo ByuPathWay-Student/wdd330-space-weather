@@ -1,12 +1,35 @@
 export function getFormResults() {
     const params = new URLSearchParams(window.location.search);
+    const accInfo = document.querySelector('#accountItms');
 
-    const email = params.get('uEmail');
-    const username = params.get('unsername');
-    const phone = params.get('phone-number') || 'N/A';
-    const fname = params.get('first-name') || 'N/A';
-    const lname = params.get('last-name') || 'N/A';
-    // Come up with a better message than 'N/A'
+    params.forEach((value, key) => {
+        localStorage.setItem(key, value)
+    })
+
+    if (localStorage.length === 0) {
+        accInfo.innerHTML = `<p>You don't have an account, to make one <a class="accntPgTxt" href="join.html">Click here!</a></p>`
+    } else {
+        const email = localStorage.getItem('uEmail');
+        const username = localStorage.getItem('username');
+        const phone = localStorage.getItem('phone-number') || '(Not set)';
+        const fname = localStorage.getItem('first-name') || '(Not set)';
+        const lname = localStorage.getItem('last-name') || '(Not set)';
+        accInfo.innerHTML = `<h3><strong>Username:</strong> ${username}</h3>
+        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Phone Number:</strong> ${phone}</p>
+        <p><strong>First Name:</strong> ${fname}</p>
+        <p><strong>Last Name:</strong> ${lname}</p>`;
+    }
+
 }
-// save everytime the user hits "Create Account" to keep track of if they've created an
-// account just in case they go to the account page without making a account.
+
+export function loadWelcomeMsg() {
+
+    const welcomeMsg = document.querySelector('#welcomeMsg')
+    const username = localStorage.getItem('username');
+    if (!username) {
+        welcomeMsg.textContent = 'Welcome to Space Weather!';
+    } else {
+        welcomeMsg.textContent = `Welcome back ${username}!`;
+    }
+}

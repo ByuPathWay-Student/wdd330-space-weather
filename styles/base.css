@@ -91,6 +91,18 @@ footer {
     color: var(--accent-color-one);
 }
 
+#welcomeMsg {
+    text-align: center;
+    margin: 1.5rem auto;
+    padding: 1rem;
+    border-radius: 10px;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 17px;
+    border: 5px solid var(--accent-color-one);
+    width: 25%;
+}
+
 .weatherDisplay {
     text-align: center;
     padding: 1rem;
@@ -333,6 +345,23 @@ input[type="tel"],
     display: block;
     margin-top: .5rem;
     border-radius: 5px;
+
+}
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="tel"]:hover {
+    background-color: #e2e2e2;
+}
+
+#userName:focus:invalid,
+#email:focus:invalid {
+    background-color: #ff0000;
+}
+
+& #userName:focus:valid,
+#email:focus:valid {
+    background-color: #73e673;
 }
 
 .subBttn {
@@ -352,8 +381,21 @@ input[type="tel"],
     background-color: #bda43c;
 }
 
-/* maybe add a celebration animation when a user makes
-an account for the first time */
+.accHead {
+    text-align: center;
+    margin: 1.5rem;
+}
+
+#accountItms {
+    padding: 1rem;
+    text-align: center;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    gap: 1rem;
+    width: 45%;
+    animation: fade 0.8s ease-in-out;
+}
 
 @keyframes floatIn {
     from {
@@ -364,6 +406,16 @@ an account for the first time */
     to {
         opacity: 1;
         transform: translateY(0)
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
     }
 }
 
@@ -484,6 +536,13 @@ an account for the first time */
     .fCardContainer {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    #accountItms {
+        text-align: left;
+        border: 1px solid var(--primary-color);
+        border-radius: 10px;
+        background-color: var(--accent-color-two);
     }
 
 }

@@ -100,7 +100,7 @@ function displaySpaceW(data) {
     <p><strong>kp-index:</strong> ${kp}</p>
     <p><strong>kp-index Estimate:</strong> ${estimate}</p>
     <p><strong>Time stamp:</strong> ${timestmp}</p>
-    <p><strong>Kp type:</strong> ${kpType}</p>`;
+    <p><strong>Kp class:</strong> ${kpType}</p>`;
     
     wDisplay.appendChild(kpCard);
 }

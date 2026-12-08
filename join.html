@@ -28,7 +28,7 @@
 
             <form action="account.html" method="GET">
                 <label for="userName"> Enter a username<span class="req">*</span>
-                    <input type="text" id="userName" name="username" required>
+                    <input type="text" id="userName" name="username" maxlength="20" required>
                 </label>
 
                 <label for="email"> Enter your email<span class="req">*</span>
@@ -36,7 +36,7 @@
                 </label>
 
                 <label for="phoneNum">Enter your phone number <span class="optionalTxt">(Optional)</span>
-                    <input type="tel" id="phoneNum" name="phone-number">
+                    <input type="tel" id="phoneNum" name="phone-number" maxlength="15" minlength="10">
                 </label>
 
                 <label for="fName">Enter your first name <span class="optionalTxt">(Optional)</span>
